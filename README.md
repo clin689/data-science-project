@@ -38,3 +38,9 @@ jupyter notebook
 ![Visualization 3](images/3.png)
 ![Visualization 4](images/4.png)
 ![Visualization 5](images/5.png)
+
+## Semester Project — Macao Tourism and Real GDP per Capita (2000–2024)
+
+In addition to the EDA 01–05 notebooks above, this repository contains my team's CISC7204 semester project in [`semester-project/`](semester-project/): the final report, executed notebook, analysis script, cleaned data, result files and four figures. The project asks whether overnight tourist arrivals track Macao's real GDP per capita; it is descriptive and makes no causal claim.
+
+Full team archive (proposal, minutes, deck, video): https://github.com/dee663385/cisc7204-Class_F-Team_03-FinalProjectArchive
